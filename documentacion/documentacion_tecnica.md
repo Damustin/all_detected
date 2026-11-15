@@ -11,7 +11,7 @@ Este documento contiene la documentación técnica del proyecto **ALL DETECTED**
 
 - Rafael Nunes
 - Damián Márquez
-- Simón Burgués
+- Simón Burgues
 - Lucas Belén
 
 ## 2. Descripción
